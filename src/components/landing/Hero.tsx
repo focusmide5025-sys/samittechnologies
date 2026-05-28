@@ -4,13 +4,13 @@ import { Reveal } from "./Reveal";
 import { TheInfiniteGrid } from "@/components/ui/the-infinite-grid";
 
 export const Hero = () => (
-  <section id="top" className="relative overflow-hidden">
-    <TheInfiniteGrid className="min-h-[85svh] bg-background/70 md:min-h-[90svh]">
+  <section id="top" className="relative w-full overflow-hidden">
+    <TheInfiniteGrid className="min-h-[100dvh] w-full bg-background/70">
       <div className="container-tight relative py-16 md:py-32">
         <Reveal className="mx-auto max-w-4xl text-center">
           <span className="inline-flex items-center gap-2 rounded-full border border-border/70 bg-background/90 px-4 py-1.5 text-[11px] font-semibold tracking-wide text-muted-foreground shadow-soft backdrop-blur-md sm:px-5 sm:py-2 sm:text-xs">
             <Sparkles className="h-3.5 w-3.5 text-primary" aria-hidden />
-            IT Training & Placement Institute
+            Premium IT Training & Career Mentorship
           </span>
           <h1 className="mt-8 text-balance text-4xl font-bold tracking-[-0.03em] text-foreground sm:text-5xl md:mt-10 md:text-7xl md:leading-[1.06]">
             Learn the skills.{" "}
@@ -20,7 +20,7 @@ export const Hero = () => (
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-lg md:mt-10 md:text-xl md:leading-relaxed">
             SamIT Technology delivers job-oriented IT training with hands-on projects, expert
-            mentors, and dedicated placement support — built to take you from learning to earning.
+            mentors, and personalized career-launch support — built to take you from learning to earning.
           </p>
           <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row sm:gap-4 md:mt-12">
             <Button asChild size="lg" className="group w-full sm:w-auto sm:min-w-[210px] sm:px-11">
@@ -33,8 +33,8 @@ export const Hero = () => (
               <a href="#contact">Contact Us</a>
             </Button>
           </div>
-          <p className="mt-10 text-xs font-medium tracking-[0.08em] text-muted-foreground/90">
-            Trusted by 2,000+ students · 95% placement assistance · Industry-led curriculum
+          <p className="mt-10 text-[10px] font-semibold tracking-[0.12em] text-muted-foreground/90 uppercase sm:text-xs">
+            Vibrant Micro-Batches · Dedicated Career Mentorship · Industry-Led Curriculum
           </p>
         </Reveal>
       </div>

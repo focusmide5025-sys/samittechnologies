@@ -2,9 +2,9 @@ import { Reveal } from "./Reveal";
 import { SectionHeading } from "./SectionHeading";
 
 const stats = [
-  { value: "2,000+", label: "Students Trained" },
-  { value: "40+", label: "Courses Offered" },
-  { value: "150+", label: "Placement Partners" },
+  { value: "15", label: "Max Students Per Batch" },
+  { value: "100%", label: "Exam Success Framework" },
+  { value: "10", label: "Career Launch Pillars" },
 ];
 
 export const About = () => (
@@ -21,12 +21,12 @@ export const About = () => (
         </h2>
       </Reveal>
 
-      <div className="mx-auto mt-10 grid max-w-3xl grid-cols-3 gap-3 sm:mt-16 sm:gap-6">
+      <div className="mx-auto mt-10 grid max-w-3xl grid-cols-3 gap-2 sm:mt-16 sm:gap-6">
         {stats.map((s, i) => (
           <Reveal key={s.label} delay={i * 80}>
-            <div className="rounded-2xl border border-border/55 bg-card/95 p-5 text-center shadow-card backdrop-blur-sm transition-all duration-300 hover:-translate-y-1 hover:border-primary/18 hover:shadow-elevated sm:rounded-3xl sm:p-8 md:p-9">
-              <div className="text-2xl font-bold tracking-tight text-primary sm:text-3xl md:text-[2.15rem]">{s.value}</div>
-              <div className="mt-1.5 text-[11px] font-medium leading-snug text-muted-foreground sm:mt-3 sm:text-sm">{s.label}</div>
+            <div className="rounded-xl border border-border/55 bg-card/95 p-3 text-center shadow-card backdrop-blur-sm transition-all duration-300 hover:-translate-y-1 hover:border-primary/18 hover:shadow-elevated sm:rounded-3xl sm:p-8 md:p-9">
+              <div className="text-xl font-bold tracking-tight text-primary sm:text-3xl md:text-[2.15rem]">{s.value}</div>
+              <div className="mt-1 text-[9px] font-medium leading-snug text-muted-foreground sm:mt-3 sm:text-sm">{s.label}</div>
             </div>
           </Reveal>
         ))}

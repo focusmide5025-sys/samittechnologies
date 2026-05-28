@@ -6,7 +6,6 @@ import {
   Hammer,
   Users,
 } from "lucide-react";
-import TestimonialSection from "@/components/ui/testimonial";
 import { cn } from "@/lib/utils";
 import { Reveal } from "./Reveal";
 import { SectionHeading } from "./SectionHeading";
@@ -15,12 +14,12 @@ const items = [
   {
     icon: BookOpenCheck,
     title: "Built for Job Readiness",
-    desc: "Our program is structured around the exact skills students need to move from learning to placement — clear concepts, guided practice, real projects, interview preparation, and mentor feedback.",
+    desc: "Our program is structured around the exact skills students need to transition from classroom learning to corporate engineering — clear concepts, guided practice, real projects, interview preparation, and mentor feedback.",
     highlights: [
       "Curriculum aligned with current hiring expectations",
       "Practice through assignments, labs, and guided projects",
       "Mock interviews and resume feedback from mentors",
-      "Support focused on confidence, communication, and placement",
+      "Support focused on confidence, communication, and career launch",
     ],
   },
   {
@@ -40,8 +39,8 @@ const items = [
   },
   {
     icon: Briefcase,
-    title: "Placement Support",
-    desc: "Resume reviews, mock interviews, and direct interview drives.",
+    title: "Career Launch Assistance",
+    desc: "Resume reviews, mock interviews, and direct referral pipelines.",
   },
   {
     icon: CalendarClock,
@@ -127,12 +126,6 @@ export const WhyUs = () => (
           );
         })}
       </div>
-
-      <Reveal className="mt-8 lg:mt-12">
-        <div className="rounded-3xl border border-border/60 bg-surface/40 p-4 sm:p-5 lg:p-8">
-          <TestimonialSection />
-        </div>
-      </Reveal>
     </div>
   </section>
 );

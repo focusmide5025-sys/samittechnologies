@@ -4,7 +4,7 @@ const links = [
   { href: "#about", label: "About" },
   { href: "#courses", label: "Courses" },
   { href: "#why-us", label: "Why Us" },
-  { href: "#placements", label: "Placements" },
+  { href: "#placements", label: "Career Pillars" },
   { href: "#contact", label: "Contact" },
 ];
 
@@ -20,7 +20,7 @@ export const Footer = () => (
           />
           <div className="hidden sm:block">
             <div className="text-sm font-semibold tracking-tight text-foreground">SamIT Technology</div>
-            <div className="mt-0.5 text-[11px] font-medium text-muted-foreground sm:text-xs">IT Training & Placement Institute</div>
+            <div className="mt-0.5 text-[11px] font-medium text-muted-foreground sm:text-xs">Premium IT Training & Career Mentorship</div>
           </div>
         </div>
 
@@ -59,7 +59,6 @@ export const Footer = () => (
 
       <div className="mt-8 flex flex-col items-start justify-between gap-3 border-t border-border/45 pt-7 text-xs font-medium text-muted-foreground sm:mt-12 sm:pt-10 md:flex-row md:items-center">
         <p>© {new Date().getFullYear()} SamIT Technology. All rights reserved.</p>
-        <p className="text-muted-foreground/90">Made with care for aspiring IT professionals.</p>
       </div>
     </div>
   </footer>

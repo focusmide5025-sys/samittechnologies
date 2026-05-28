@@ -14,7 +14,6 @@ const About       = lazy(() => import("@/components/landing/About").then(m => ({
 const Courses     = lazy(() => import("@/components/landing/Courses").then(m => ({ default: m.Courses })));
 const WhyUs       = lazy(() => import("@/components/landing/WhyUs").then(m => ({ default: m.WhyUs })));
 const Placement   = lazy(() => import("@/components/landing/Placement").then(m => ({ default: m.Placement })));
-const Testimonials = lazy(() => import("@/components/landing/Testimonials").then(m => ({ default: m.Testimonials })));
 const Contact     = lazy(() => import("@/components/landing/Contact").then(m => ({ default: m.Contact })));
 const Footer      = lazy(() => import("@/components/landing/Footer").then(m => ({ default: m.Footer })));
 
@@ -30,7 +29,6 @@ const Index = () => (
         <Courses />
         <WhyUs />
         <Placement />
-        <Testimonials />
         <Contact />
       </Suspense>
     </main>

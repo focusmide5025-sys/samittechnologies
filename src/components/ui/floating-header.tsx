@@ -22,8 +22,7 @@ const defaultLinks: FloatingHeaderLink[] = [
   { label: "About", href: "#about" },
   { label: "Courses", href: "#courses" },
   { label: "Why Us", href: "#why-us" },
-  { label: "Placements", href: "#placements" },
-  { label: "Testimonials", href: "#testimonials" },
+  { label: "Career Pillars", href: "#placements" },
   { label: "Contact", href: "#contact" },
 ];
 

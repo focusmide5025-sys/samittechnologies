@@ -65,23 +65,23 @@ export const TheInfiniteGrid = ({ className, children }: InfiniteGridProps) => {
     <div
       onMouseMove={handleMouseMove}
       className={cn(
-        "relative flex min-h-[88svh] w-full flex-col items-center justify-center overflow-hidden bg-background",
+        "relative flex min-h-[100dvh] w-full flex-col items-center justify-center overflow-hidden bg-background",
         className,
       )}
     >
-      <div className="absolute inset-0 z-0 opacity-[0.05]">
+      <div className="absolute inset-0 z-0 h-full w-full opacity-[0.05]">
         <GridPattern offsetX={gridOffsetX} offsetY={gridOffsetY} />
       </div>
       {!shouldReduceMotion && (
         <motion.div
-          className="absolute inset-0 z-0 opacity-30"
+          className="absolute inset-0 z-0 h-full w-full opacity-30"
           style={{ maskImage, WebkitMaskImage: maskImage, willChange: "transform, opacity" }}
         >
           <GridPattern offsetX={gridOffsetX} offsetY={gridOffsetY} />
         </motion.div>
       )}
 
-      <div className="pointer-events-none absolute inset-0 z-0">
+      <div className="pointer-events-none absolute inset-0 z-0 h-full w-full">
         <div className="absolute -right-[20%] -top-[20%] h-[40%] w-[40%] rounded-full bg-primary/14 blur-[80px]" />
         <div className="absolute right-[8%] -top-[8%] h-[20%] w-[20%] rounded-full bg-accent/12 blur-[68px]" />
         <div className="absolute -bottom-[20%] -left-[10%] h-[40%] w-[40%] rounded-full bg-[hsl(40_45%_58%/.11)] blur-[80px]" />

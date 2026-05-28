@@ -61,7 +61,7 @@ const Stars = ({ count = 5 }: { count?: number }) => (
 export default function TestimonialSection({
   className,
   title = "What Our Students Say",
-  description = "Join thousands of successful learners who transformed their careers with us.",
+  description = "Join ambitious learners who transformed their careers with us.",
   items = defaultItems,
 }: TestimonialProps) {
   return (
